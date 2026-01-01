@@ -1,0 +1,381 @@
+{
+  "version": "1.0",
+  "title": "Plaud Note Pro Product Analysis Knowledge Graph",
+  "summary": "A deep dive into the Plaud Note Pro, analyzing its value proposition as an AI hardware device that solves information fragmentation and incompleteness through multimodal input, hardware-based interaction, and multi-dimensional AI analysis.",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Plaud Note Pro",
+      "kind": "Product",
+      "description": "An AI-powered voice recorder and note-taking hardware device.",
+      "time": {
+        "startSec": 0.52,
+        "endSec": 0.55
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "startSec": 0.52,
+          "endSec": 0.55,
+          "text": "看到这个Plaud Note Pro了"
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "label": "Smart Consultant",
+      "kind": "Value",
+      "description": "The core identity of the product, shifting from a simple recorder to an intelligent partner.",
+      "time": {
+        "startSec": 0.47,
+        "endSec": 0.5
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "startSec": 0.47,
+          "endSec": 0.5,
+          "text": "更像是我的一个随身的智能参谋"
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "label": "Fragmented Information",
+      "kind": "PainPoint",
+      "description": "Information is scattered across face-to-face meetings, calls, WeChat, and various apps.",
+      "time": {
+        "startSec": 1.15,
+        "endSec": 1.35
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "startSec": 1.29,
+          "endSec": 1.33,
+          "text": "所有的信息都会被碎片化存在不同的一个地方"
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "label": "Hardware Interaction Entry",
+      "kind": "Feature",
+      "description": "A physical button to immediately start recording, unifying the entry point for all audio data.",
+      "time": {
+        "startSec": 1.08,
+        "endSec": 1.15
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "startSec": 1.08,
+          "endSec": 1.11,
+          "text": "用硬件级的交互入口"
+        },
+        {
+          "source": "visual",
+          "startSec": 1.48,
+          "endSec": 1.5,
+          "text": "User pressing the button on the device attached to phone"
+        }
+      ]
+    },
+    {
+      "id": "n5",
+      "label": "MagSafe Card Design",
+      "kind": "Feature",
+      "description": "Slim, credit-card sized design that attaches magnetically to phones.",
+      "time": {
+        "startSec": 1.56,
+        "endSec": 2
+      },
+      "evidence": [
+        {
+          "source": "visual",
+          "startSec": 1.4,
+          "endSec": 1.43,
+          "text": "Device snapping onto the back of an iPhone"
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "label": "Incomplete Information Capture",
+      "kind": "PainPoint",
+      "description": "Traditional recorders only capture audio, missing visuals (PPTs) and context.",
+      "time": {
+        "startSec": 2.24,
+        "endSec": 2.35
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "startSec": 2.28,
+          "endSec": 2.31,
+          "text": "只能录制到语音的信息"
+        }
+      ]
+    },
+    {
+      "id": "n7",
+      "label": "Multimodal Input",
+      "kind": "Feature",
+      "description": "Capturing audio, photos (visuals), and text notes simultaneously on one timeline.",
+      "time": {
+        "startSec": 2.36,
+        "endSec": 2.5
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "startSec": 2.36,
+          "endSec": 2.4,
+          "text": "这次的多模态输入彻底解决了这个痛点"
+        },
+        {
+          "source": "visual",
+          "startSec": 2.4,
+          "endSec": 2.45,
+          "text": "User taking a photo of a presentation slide while recording"
+        }
+      ]
+    },
+    {
+      "id": "n8",
+      "label": "One-click Tagging",
+      "kind": "Feature",
+      "description": "Pressing a button during recording to mark key moments for AI alignment.",
+      "time": {
+        "startSec": 3.01,
+        "endSec": 3.1
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "startSec": 3.03,
+          "endSec": 3.06,
+          "text": "可以短按按键一键标记"
+        }
+      ]
+    },
+    {
+      "id": "n9",
+      "label": "Multi-dimensional Summary",
+      "kind": "Feature",
+      "description": "AI analysis that goes beyond transcription to analyze intent, logic, and power dynamics.",
+      "time": {
+        "startSec": 3.41,
+        "endSec": 4
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "startSec": 3.56,
+          "endSec": 3.58,
+          "text": "进行不同维度不同视角的深度分析"
+        }
+      ]
+    },
+    {
+      "id": "n10",
+      "label": "Debate Analysis Scenario",
+      "kind": "Scenario",
+      "description": "Using a debate competition to demonstrate intent analysis and power dynamic evaluation.",
+      "time": {
+        "startSec": 4.02,
+        "endSec": 4.2
+      },
+      "evidence": [
+        {
+          "source": "visual",
+          "startSec": 4.02,
+          "endSec": 4.06,
+          "text": "Footage of a debate competition"
+        }
+      ]
+    },
+    {
+      "id": "n11",
+      "label": "Persona Templates",
+      "kind": "Feature",
+      "description": "Customized analysis models for specific professions like doctors, lawyers, and sales.",
+      "time": {
+        "startSec": 4.37,
+        "endSec": 4.47
+      },
+      "evidence": [
+        {
+          "source": "visual",
+          "startSec": 4.41,
+          "endSec": 4.45,
+          "text": "App screen showing templates for Medical, Sales, Consulting"
+        }
+      ]
+    },
+    {
+      "id": "n12",
+      "label": "Ask Plaud",
+      "kind": "Feature",
+      "description": "A RAG-based chat interface to ask questions about the recording content.",
+      "time": {
+        "startSec": 4.5,
+        "endSec": 5.1
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "startSec": 4.5,
+          "endSec": 4.52,
+          "text": "最香的当然是这个Ask Plaud"
+        }
+      ]
+    },
+    {
+      "id": "n13",
+      "label": "Workflow Automation",
+      "kind": "Benefit",
+      "description": "Automatically generating emails or documents to streamline work processes.",
+      "time": {
+        "startSec": 5.15,
+        "endSec": 5.2
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "startSec": 5.15,
+          "endSec": 5.18,
+          "text": "直接写好会议的邮件发给领导"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "n1",
+      "target": "n2",
+      "kind": "PROVIDES",
+      "label": "positions as",
+      "confidence": 1
+    },
+    {
+      "id": "e2",
+      "source": "n1",
+      "target": "n4",
+      "kind": "HAS_FEATURE",
+      "label": "features",
+      "confidence": 1
+    },
+    {
+      "id": "e3",
+      "source": "n4",
+      "target": "n3",
+      "kind": "SOLVES",
+      "label": "unifies",
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "transcript",
+          "startSec": 1.36,
+          "endSec": 1.39,
+          "text": "它就可以把这些碎片统一整理在一个APP里面"
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "source": "n1",
+      "target": "n5",
+      "kind": "HAS_FEATURE",
+      "label": "designed as",
+      "confidence": 1
+    },
+    {
+      "id": "e5",
+      "source": "n1",
+      "target": "n7",
+      "kind": "HAS_FEATURE",
+      "label": "supports",
+      "confidence": 1
+    },
+    {
+      "id": "e6",
+      "source": "n7",
+      "target": "n6",
+      "kind": "SOLVES",
+      "label": "completes",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "transcript",
+          "startSec": 2.36,
+          "endSec": 2.39,
+          "text": "这次的多模态输入彻底解决了这个痛点"
+        }
+      ]
+    },
+    {
+      "id": "e7",
+      "source": "n1",
+      "target": "n8",
+      "kind": "HAS_FEATURE",
+      "label": "includes",
+      "confidence": 1
+    },
+    {
+      "id": "e8",
+      "source": "n1",
+      "target": "n9",
+      "kind": "HAS_FEATURE",
+      "label": "performs",
+      "confidence": 1
+    },
+    {
+      "id": "e9",
+      "source": "n9",
+      "target": "n10",
+      "kind": "DEMONSTRATES",
+      "label": "analyzed in",
+      "confidence": 0.9
+    },
+    {
+      "id": "e10",
+      "source": "n1",
+      "target": "n11",
+      "kind": "HAS_FEATURE",
+      "label": "offers",
+      "confidence": 1
+    },
+    {
+      "id": "e11",
+      "source": "n1",
+      "target": "n12",
+      "kind": "HAS_FEATURE",
+      "label": "enables",
+      "confidence": 1
+    },
+    {
+      "id": "e12",
+      "source": "n12",
+      "target": "n13",
+      "kind": "ENABLES",
+      "label": "streamlines",
+      "confidence": 0.9
+    }
+  ],
+  "_generatedAt": "2026-01-01T13:21:27.056Z",
+  "_videoFile": "Plaud_Note_Pro，让每个人都可以轻松简单的使用AI.mp4",
+  "_promptMeta": {
+    "keyTopics": [
+      "AI硬件",
+      "信息碎片化",
+      "多模态输入",
+      "知识图谱分析",
+      "办公效率",
+      "Pardon Note Pro"
+    ],
+    "keyEntities": 4,
+    "timelineOutline": 6
+  }
+}

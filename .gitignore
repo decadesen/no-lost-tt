@@ -1,0 +1,64 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+tmp/
+temp/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments (Explicit paths just in case)
+backend/venv/
+backendv2/venv/
+
+# Database
+*.db
+*.sqlite3
+*.sqlite
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.npm/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project Specific - Media & Large Files
+# Ignore all video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Ignore static video directories content but keep gitkeep if exists
+backend/static/videos/*
+!backend/static/videos/.gitkeep
+backendv2/static/*
+!backendv2/static/.gitkeep
+
+# Secrets
+.env
+.env.*
